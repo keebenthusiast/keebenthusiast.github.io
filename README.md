@@ -2,11 +2,18 @@
 
 I am a Computer Science graduate who achieved a Bachelors in December of 2020. I have an interest in firmware and embedded software development.
 
+In the past several years I've been working in the embedded software sphere and always eager to learn more new technologies.
+
 ## Personal Projects
 
 I sort these from newest to oldest. Feel free to drop by my linkedin to see what projects I have done professionally.
 
 I've also done a good amount of tiny projects during my time in college and university, feel free to ask about those if desired.
+
+### kiss-light hub 2.0
+
+**IN PROCESS** - Successor to the original hub. The idea behind this version is to still utilize mqtt, but make the application more RESTful and use HTTP as the protocol to change tasmota device states.
+Another huge change, is this project will use automake to make it easier to integrate in a yocto/buildroot/OpenWRT environment. The driving force behind this updated version is now I have an entire house to automate and I need something that I can easily expand upon later. Sure I could use something like home-assistant but I love me a challenge firstly, and secondly I want this to be something that can run on basically anything that can run Linux.
 
 ### kiss-light hub
 
