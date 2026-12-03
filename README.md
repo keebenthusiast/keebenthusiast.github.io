@@ -12,8 +12,10 @@ I've also done a good amount of tiny projects during my time in college and univ
 
 ### kiss-light hub 2.0
 
-**IN PROCESS** - Successor to the original hub. The idea behind this version is to still utilize mqtt, but make the application more RESTful and use HTTP as the protocol to change tasmota device states.
+**IN PROCESS** (ask for the source) - Successor to the original hub. The idea behind this version is to still utilize mqtt, but make the application more RESTful and use HTTP as the protocol to change tasmota device states.
 Another huge change, is this project will use automake to make it easier to integrate in a yocto/buildroot/OpenWRT environment. The driving force behind this updated version is now I have an entire house to automate and I need something that I can easily expand upon later. Sure I could use something like home-assistant but I love me a challenge firstly, and secondly I want this to be something that can run on basically anything that can run Linux.
+Since this will be used to automate an entire house, this project can now connect up to 50 different mqtt brokers (can be compiled for more), and makes full use of RESTful APIs as predicted.
+One fun aspect is this project can be developed on a linux system, or even a MacOS system as I can build a workable copy on my macbook pro, but being written in C, it is meant to be somewhat portable.
 
 ### kiss-light hub
 
